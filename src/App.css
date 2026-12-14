@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cookie&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --pink: #cc1d77;
+  --blue: #60cae5;
+  --yellow: #faa31a;
+  --sb-track-color: #000000;
+  --sb-thumb-color: #e1e1e1;
+  --sb-size: 6px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Google Sans", sans-serif;
+  background-color: var(--black);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.text-cookie {
+   font-family: "Cookie", cursive;
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 11px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 11px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+    scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  }
+}
