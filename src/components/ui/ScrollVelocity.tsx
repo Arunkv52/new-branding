@@ -260,7 +260,7 @@ function VelocityText({
   for (let i = 0; i < numCopies; i++) {
     spans.push(
       <span
-        className={`flex-shrink-0 ${className}`}
+        className={`shrink-0 ${className}`}
         key={i}
         ref={i === 0 ? copyRef : null}
         aria-hidden={i > 0 ? true : undefined}
@@ -299,7 +299,7 @@ function VelocityText({
       onClickCapture={draggable ? handleClickCapture : undefined}
     >
       <motion.div
-        className={`${scrollerClassName} flex whitespace-nowrap text-center  text-4xl font-bold tracking-[-0.02em] drop-shadow md:text-[5rem] md:leading-[5rem]`}
+        className={`${scrollerClassName} flex whitespace-nowrap text-center  text-4xl font-bold tracking-[-0.02em] drop-shadow md:text-[5rem] md:leading-20`}
         style={{ x, skewX, scaleY, ...typeStyle, ...scrollerStyle }}
       >
         {spans}

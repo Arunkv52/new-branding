@@ -88,10 +88,10 @@ function ParallaxImage ({ src, alt }: { src: string; alt: string }) {
   return (
     <div
       ref={frame}
-      className='relative aspect-[16/10] w-full overflow-hidden bg-[#161616]'
+      className='relative aspect-16/10 w-full overflow-hidden bg-[#161616]'
     >
       <motion.div
-        className='absolute inset-x-0 -top-[8%] h-[116%]'
+        className='absolute inset-x-0 top-[-8%] h-[116%]'
         style={reduceMotion ? undefined : { y }}
       >
         {src ? (
@@ -141,9 +141,9 @@ export default function Industries () {
         <Title />
 
         {/* Two columns: images (left) and the sticky panel (right) */}
-        <div className='mt-6 grid gap-x-[22px] md:px-20 px-5 lg:grid-cols-[minmax(0,1fr)_minmax(340px,32%)]'>
+        <div className='mt-6 grid gap-x-5.5 md:px-20 px-5 lg:grid-cols-[minmax(0,1fr)_minmax(340px,32%)]'>
           {/* LEFT: scrolls normally */}
-          <div ref={imagesColumn} className='flex flex-col gap-[22px] pb-24'>
+          <div ref={imagesColumn} className='flex flex-col gap-5.5 pb-24'>
             {IMAGES.map(image => (
               <ParallaxImage key={image.alt} src={image.src} alt={image.alt} />
             ))}
@@ -151,7 +151,7 @@ export default function Industries () {
 
           {/* RIGHT: stays pinned while the left column scrolls.
               On mobile it is a normal block shown above the images. */}
-          <aside className='order-first mb-8 lg:order-none lg:sticky lg:top-0 lg:mb-0 lg:flex lg:h-screen lg:flex-col lg:self-start'>
+          <aside className='order-first mb-8 lg:order-0 lg:sticky lg:top-0 lg:mb-0 lg:flex lg:h-screen lg:flex-col lg:self-start'>
             {/* Overview */}
             <div className={`border-t ${LINE} pt-4 text-white`}>
               <p className='md:text-[11px] text-2xl uppercase leading-none'>Overview</p>

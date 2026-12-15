@@ -93,7 +93,7 @@ function Chip({
       <span
         className="block rounded border border-[#cfcfcf] px-2.5 py-1.5 text-[15px] text-white transition-colors
                    hover:border-black peer-checked:border-[#222] peer-checked:bg-[#222] peer-checked:text-white
-                   peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-black"
+                   peer-focus-visible:outline peer-focus-visible:outline-offset-2 peer-focus-visible:outline-black"
       >
         {label}
       </span>
@@ -246,7 +246,7 @@ export default function Contact() {
 
             <div>
               <h2 className={LABEL}>Follow us</h2>
-              <ul className="mt-4 flex gap-4 text-[#fff]">
+              <ul className="mt-4 flex gap-4 text-white">
                 {SOCIALS.map((s) => (
                   <li key={s.name}>
                     <a
@@ -372,7 +372,7 @@ export default function Contact() {
           </div>
 
           {/* Hidden spam trap: people never see it */}
-          <div className="absolute -left-[9999px]" aria-hidden="true">
+          <div className="absolute left-[-9999px]" aria-hidden="true">
             <label>
               Website
               <input type="text" tabIndex={-1} autoComplete="off" {...register("website")} />
@@ -412,7 +412,7 @@ export default function Contact() {
               disabled={isSubmitting}
               className="group flex items-center gap-6 rounded-sm bg-[#222] py-1 pl-6 pr-1 text-lg font-light text-white
                          transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60
-                         focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black"
+                         focus-visible:outline focus-visible:outline-offset-2 focus-visible:outline-black"
             >
               {isSubmitting ? "Sending…" : "Send message"}
               <span className="grid h-11 w-11 place-items-center border border-black bg-[#e4e4e4] text-black transition-transform group-hover:translate-x-0.5">

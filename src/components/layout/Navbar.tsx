@@ -63,7 +63,7 @@ const Navbar = () => {
           className={`
             flex items-center justify-between px-5 md:px-10
             transition-all duration-500
-            ${scrolled ? 'h-[68px]' : 'h-[85px]'}
+            ${scrolled ? 'h-17' : 'h-21.25'}
           `}
         >
 
