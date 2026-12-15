@@ -7,7 +7,7 @@ import Industries from '../layout/Industries'
 import Faqs from '../layout/Faqs'
 import SplashCursor from '../ui/SplashCursor'
 import Partner from '../layout/Partner'
-import ScrollIndustry from '../layout/ScrollIndustry'
+
 
 const Home = () => {
   return (
@@ -31,7 +31,6 @@ const Home = () => {
         <Navbar />
         <Herosection />
         <Partner />
-        <ScrollIndustry />
         <Ourapproach />
         <About />
         <Industries />

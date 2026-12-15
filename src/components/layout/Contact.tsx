@@ -206,9 +206,9 @@ export default function Contact() {
           Delete this line if your header already works on a light page. */}
      
 
-      <div className="mx-auto max-w-7xl pb-24 pt-40 text-white">
+      <div className="md:mx-auto md:max-w-7xl md:pb-24 md:pt-40 py-30 text-white">
         {/* ---------- Top: headline + contact info ---------- */}
-        <section className="grid gap-x-6 gap-y-14 lg:grid-cols-2">
+        <section className="grid gap-x-6 gap-y-14 lg:grid-cols-2 md:px-0 px-5">
           <h1 className="text-[clamp(3rem,6.6vw,8rem)] text-white leading-[1.02] tracking-[-0.04em]">
             {HEADLINE[0]}
             <br />
@@ -270,7 +270,7 @@ export default function Contact() {
           onSubmit={handleSubmit(onSubmit)}
           noValidate
           aria-label="Contact form"
-          className="mt-28 lg:mt-40"
+          className="mt-28 lg:mt-40 md:px-0 px-5"
         >
           {/* Four underlined fields */}
           <div className="grid gap-x-6 gap-y-14 lg:grid-cols-2 lg:gap-y-20">

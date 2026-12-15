@@ -133,7 +133,7 @@ const Ourapproach = () => {
   return (
     <>
       <motion.div
-        className='grid md:grid-cols-2 grid-cols-1 gap-y-4 md:px-20 px-5  md:pt-30 md:pb-10'
+        className='grid md:grid-cols-2 grid-cols-1 gap-y-4 md:px-20 px-5  md:pt-30 mt-20 md:pb-10 pb-10'
         variants={headerContainer}
         initial='hidden'
         whileInView='show'

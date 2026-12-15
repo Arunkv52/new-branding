@@ -4,7 +4,7 @@ import ScrollVelocity from '../ui/ScrollVelocity'
 const Herosection = () => {
   return (
     <>
-      <div className='md:px-20 px-5 md:py-5 mt-30 hero-section'>
+      <div className='md:px-20 px-5 md:py-5 py-0 md:mt-30 mt-50 hero-section'>
         {/* <div className='md:pt-20 pt-20 md:pb-5 pb-5 flex justify-center items-end'>
           <h2 className='md:text-7xl font-normal text-5xl max-w-4xl mx-auto'>
             Digital brands <span className='text-cookie text-(--yellow) font-normal'>Designed </span>to
@@ -33,7 +33,7 @@ const Herosection = () => {
           letterSpacing='-0.02em'
           lineHeight={0.9}
         />
-        <div className='flex justify-center items-end max-w-1/3 mx-auto text-center'>
+        <div className='md:max-w-1/3 mx-auto text-center'>
           <p className=' text-base text-white/50'>
             We are a distinguished branding company, as we are committed to
             cultivating

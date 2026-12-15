@@ -44,7 +44,7 @@ const Navbar = () => {
   }, [])
 
   return (
-    <header className='fixed top-0 left-0 z-50 w-full px-3 md:px-3'>
+    <header className='fixed top-0 left-0 z-50 w-full px-0 md:px-3'>
 
       {/* Navbar Container */}
       <div
@@ -113,7 +113,7 @@ const Navbar = () => {
               aria-label={open ? 'Close menu' : 'Open menu'}
               aria-expanded={open}
               onClick={() => setOpen(prev => !prev)}
-              className='rounded-md p-2 text-2xl text-white transition-colors hover:bg-white/10 lg:hidden'
+              className='rounded-md p-2 text-3xl text-white transition-colors hover:bg-white/10 lg:hidden'
             >
               {open ? <HiX /> : <HiMenuAlt3 />}
             </button>
@@ -128,7 +128,7 @@ const Navbar = () => {
             ${
               open
                 ? 'grid-rows-[1fr] opacity-100'
-                : 'grid-rows-[0fr] opacity-0'
+                : 'grid-rows-[0fr] opacity-50'
             }
           `}
         >

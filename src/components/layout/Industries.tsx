@@ -53,7 +53,7 @@ const LINE = 'border-[#cfe39a]/25' // thin divider lines
 /** Big headline. Each line slides up once when the page loads. */
 function Title () {
   return (
-    <h1 className={`text-white px-[60px] pt-16 md:text-5xl leading-[0.86]`}>
+    <h1 className={`text-white md:px-60 px-5 pt-16 md:text-5xl text-5xl leading-[0.86]`}>
       {TITLE.map((line, i) => (
         <span key={line} className='block overflow-hidden pb-[0.04em]'>
           <motion.span
@@ -141,7 +141,7 @@ export default function Industries () {
         <Title />
 
         {/* Two columns: images (left) and the sticky panel (right) */}
-        <div className='mt-6 grid gap-x-[22px] px-[60px] lg:grid-cols-[minmax(0,1fr)_minmax(340px,32%)]'>
+        <div className='mt-6 grid gap-x-[22px] md:px-20 px-5 lg:grid-cols-[minmax(0,1fr)_minmax(340px,32%)]'>
           {/* LEFT: scrolls normally */}
           <div ref={imagesColumn} className='flex flex-col gap-[22px] pb-24'>
             {IMAGES.map(image => (
@@ -154,8 +154,8 @@ export default function Industries () {
           <aside className='order-first mb-8 lg:order-none lg:sticky lg:top-0 lg:mb-0 lg:flex lg:h-screen lg:flex-col lg:self-start'>
             {/* Overview */}
             <div className={`border-t ${LINE} pt-4 text-white`}>
-              <p className='text-[11px] uppercase leading-none'>Overview</p>
-              <p className={`mt-4 max-w-[26ch] md:text-3xl leading-[1.02]`}>
+              <p className='md:text-[11px] text-2xl uppercase leading-none'>Overview</p>
+              <p className={`mt-4 max-w-[26ch] md:text-3xl text-xl leading-[1.02]`}>
                 {OVERVIEW}
               </p>
             </div>
