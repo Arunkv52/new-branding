@@ -53,7 +53,7 @@ const LINE = 'border-[#cfe39a]/25' // thin divider lines
 /** Big headline. Each line slides up once when the page loads. */
 function Title () {
   return (
-    <h1 className={`text-white md:px-60 px-5 pt-16 md:text-5xl text-5xl leading-[0.86]`}>
+    <h1 className={`text-white md:px-20 px-5 pt-16 md:text-5xl text-5xl leading-[0.86]`}>
       {TITLE.map((line, i) => (
         <span key={line} className='block overflow-hidden pb-[0.04em]'>
           <motion.span
